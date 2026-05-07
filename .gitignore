@@ -4,4 +4,4 @@ __pycache__/
 .ipynb_checkpoints/
 verify_output.py
 *.pdf
-slide-*.jpg
+slide-*.jpgdata/input/googleReview.csv

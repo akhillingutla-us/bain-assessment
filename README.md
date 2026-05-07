@@ -21,12 +21,14 @@ Contact: akhil.lingutla@gmail.com · GitHub: [@akhillingutla-us](https://github.
 
 ## Quick start
 
-```bash
+The provided `googleReview.csv` should be placed in `data/input/` before running.
+
+\`\`\`bash
 pip install -r requirements.txt
 python extract_locations.py
 python associate_reviews.py
 python compute_insights.py
-```
+\`\`\`
 
 Each script is independent and can be re-run on demand. The two scripts that fetch from `lamadeleine.com` need an unblocked outbound IP — most cloud and CI environments are 403'd by the site's CDN. Local machines work fine. (See **Operational notes** below.)
 
